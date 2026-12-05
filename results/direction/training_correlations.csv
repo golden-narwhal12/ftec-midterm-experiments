@@ -1,0 +1,5 @@
+feature,train_pearson_with_next_return
+sentiment_lag_0,0.05023306689770891
+sentiment_mean_5,-0.025614717420226092
+sentiment_change,0.1029037164023656
+sentiment_acceleration,0.10126359367316559

@@ -1,0 +1,184 @@
+{
+  "raw_price_rows": 1779,
+  "raw_news_rows": 127176,
+  "unique_dated_titles": 117277,
+  "usable_examples": 1773,
+  "covered_sessions": 1773,
+  "splits": [
+    {
+      "split": "train",
+      "examples": 1020,
+      "first_date": "2016-12-12",
+      "last_date": "2020-12-30",
+      "up_fraction": 0.5941176470588235
+    },
+    {
+      "split": "validation",
+      "examples": 251,
+      "first_date": "2021-01-04",
+      "last_date": "2021-12-30",
+      "up_fraction": 0.5298804780876494
+    },
+    {
+      "split": "test",
+      "examples": 500,
+      "first_date": "2022-01-03",
+      "last_date": "2023-12-28",
+      "up_fraction": 0.52
+    }
+  ],
+  "test_results": [
+    {
+      "model": "Training frequency baseline",
+      "inputs": "No features",
+      "setting": "",
+      "test_examples": 500,
+      "accuracy": 0.52,
+      "balanced_accuracy": 0.5,
+      "log_loss": 0.7000154774124
+    },
+    {
+      "model": "Logistic regression",
+      "inputs": "Price history",
+      "setting": "0.01",
+      "test_examples": 500,
+      "accuracy": 0.524,
+      "balanced_accuracy": 0.5067307692307692,
+      "log_loss": 0.707618935748982
+    },
+    {
+      "model": "Logistic regression",
+      "inputs": "Sentiment history",
+      "setting": "10.0",
+      "test_examples": 500,
+      "accuracy": 0.508,
+      "balanced_accuracy": 0.48926282051282055,
+      "log_loss": 0.7124080202416778
+    },
+    {
+      "model": "Logistic regression",
+      "inputs": "Both",
+      "setting": "0.01",
+      "test_examples": 500,
+      "accuracy": 0.514,
+      "balanced_accuracy": 0.49711538461538457,
+      "log_loss": 0.7127643980124054
+    },
+    {
+      "model": "Random forest",
+      "inputs": "Price history",
+      "setting": "2",
+      "test_examples": 500,
+      "accuracy": 0.524,
+      "balanced_accuracy": 0.5075320512820513,
+      "log_loss": 0.7006503773878696
+    },
+    {
+      "model": "Random forest",
+      "inputs": "Sentiment history",
+      "setting": "4",
+      "test_examples": 500,
+      "accuracy": 0.524,
+      "balanced_accuracy": 0.5089743589743589,
+      "log_loss": 0.7139038856976608
+    },
+    {
+      "model": "Random forest",
+      "inputs": "Both",
+      "setting": "2",
+      "test_examples": 500,
+      "accuracy": 0.532,
+      "balanced_accuracy": 0.5145833333333333,
+      "log_loss": 0.7024947283486338
+    }
+  ],
+  "training_correlations": [
+    {
+      "feature": "sentiment_lag_0",
+      "train_pearson_with_next_return": 0.05023306689770891
+    },
+    {
+      "feature": "sentiment_mean_5",
+      "train_pearson_with_next_return": -0.025614717420226092
+    },
+    {
+      "feature": "sentiment_change",
+      "train_pearson_with_next_return": 0.1029037164023656
+    },
+    {
+      "feature": "sentiment_acceleration",
+      "train_pearson_with_next_return": 0.10126359367316559
+    }
+  ],
+  "regression_settings": {
+    "Ridge": 0.1,
+    "Lasso": 0.1
+  },
+  "lasso_nonzero_coefficients": 3,
+  "return_forecast_results": [
+    {
+      "model": "No change",
+      "test_examples": 500,
+      "rmse_pp": 1.7253654051069682,
+      "mae_pp": 1.3301827587092334,
+      "r2": -0.00021033973568052033,
+      "direction_accuracy": 0.48
+    },
+    {
+      "model": "Training mean return",
+      "test_examples": 500,
+      "rmse_pp": 1.7275245631430196,
+      "mae_pp": 1.3297684451067584,
+      "r2": -0.0027152740274194453,
+      "direction_accuracy": 0.52
+    },
+    {
+      "model": "Ordinary linear regression",
+      "test_examples": 500,
+      "rmse_pp": 1.787214572829276,
+      "mae_pp": 1.39443173017973,
+      "r2": -0.0732046903784982,
+      "direction_accuracy": 0.496
+    },
+    {
+      "model": "Ridge",
+      "test_examples": 500,
+      "rmse_pp": 1.7854421804792462,
+      "mae_pp": 1.392420743683491,
+      "r2": -0.07107713767169854,
+      "direction_accuracy": 0.486
+    },
+    {
+      "model": "Lasso",
+      "test_examples": 500,
+      "rmse_pp": 1.755937587725388,
+      "mae_pp": 1.363024499674578,
+      "r2": -0.03597033368514757,
+      "direction_accuracy": 0.502
+    },
+    {
+      "model": "Prophet calendar only",
+      "test_examples": 500,
+      "rmse_pp": 1.7319557902606812,
+      "mae_pp": 1.3326301803724352,
+      "r2": -0.00786594783099126,
+      "direction_accuracy": 0.546
+    },
+    {
+      "model": "Prophet + price",
+      "test_examples": 500,
+      "rmse_pp": 1.7936780922127653,
+      "mae_pp": 1.3958998311742257,
+      "r2": -0.08098128619084766,
+      "direction_accuracy": 0.52
+    },
+    {
+      "model": "Prophet + price + sentiment",
+      "test_examples": 500,
+      "rmse_pp": 1.7957741509254963,
+      "mae_pp": 1.4010081243463524,
+      "r2": -0.08350919143647872,
+      "direction_accuracy": 0.498
+    }
+  ]
+}
