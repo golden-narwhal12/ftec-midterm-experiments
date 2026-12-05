@@ -1,0 +1,19 @@
+model,inputs,setting,validation_log_loss
+Logistic regression,Price history,0.01,0.6990732329522352
+Logistic regression,Price history,0.1,0.7003193946122616
+Logistic regression,Price history,1.0,0.7006067006711955
+Logistic regression,Price history,10.0,0.70097257400583
+Logistic regression,Sentiment history,0.01,0.6917601372325084
+Logistic regression,Sentiment history,0.1,0.6909921984423069
+Logistic regression,Sentiment history,1.0,0.6908912887026897
+Logistic regression,Sentiment history,10.0,0.6908809466606441
+Logistic regression,Both,0.01,0.6922178078601728
+Logistic regression,Both,0.1,0.693123580889266
+Logistic regression,Both,1.0,0.6934044099834094
+Logistic regression,Both,10.0,0.6938482167738491
+Random forest,Price history,2.0,0.6984651778166119
+Random forest,Price history,4.0,0.7000864918259957
+Random forest,Sentiment history,2.0,0.690563141583287
+Random forest,Sentiment history,4.0,0.6871163675128822
+Random forest,Both,2.0,0.6910282261517976
+Random forest,Both,4.0,0.6919959534220103

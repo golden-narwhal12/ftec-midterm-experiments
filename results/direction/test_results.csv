@@ -1,0 +1,8 @@
+model,inputs,setting,test_examples,accuracy,balanced_accuracy,log_loss
+Training frequency baseline,No features,,500,0.52,0.5,0.7000154774124
+Logistic regression,Price history,0.01,500,0.524,0.5067307692307692,0.707618935748982
+Logistic regression,Sentiment history,10.0,500,0.508,0.48926282051282055,0.7124080202416778
+Logistic regression,Both,0.01,500,0.514,0.49711538461538457,0.7127643980124054
+Random forest,Price history,2,500,0.524,0.5075320512820513,0.7006503773878696
+Random forest,Sentiment history,4,500,0.524,0.5089743589743589,0.7139038856976608
+Random forest,Both,2,500,0.532,0.5145833333333333,0.7024947283486338
