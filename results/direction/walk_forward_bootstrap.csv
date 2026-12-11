@@ -1,0 +1,17 @@
+comparison,mean_difference,ci95_low,ci95_high,share_resamples_le_0
+Logistic regression | Price history vs baseline: accuracy gain,0.003977724741447892,-0.007955449482895784,0.018297533810660304,0.2408
+Logistic regression | Price history vs baseline: log-loss improvement,-0.0016265220711095805,-0.005983880657582693,0.002717633081653114,0.7658
+Logistic regression | Sentiment history vs baseline: accuracy gain,-0.011933174224343675,-0.022275258552108195,0.0015910898965791568,0.9582
+Logistic regression | Sentiment history vs baseline: log-loss improvement,-0.007471864365024775,-0.01212434650679651,-0.0013146917300613313,0.9902
+Logistic regression | Both vs baseline: accuracy gain,0.0,-0.014319809069212411,0.017501988862370723,0.4324
+Logistic regression | Both vs baseline: log-loss improvement,-0.005194247532661286,-0.010607311512944253,0.001724387576780822,0.9178
+Random forest | Price history vs baseline: accuracy gain,-0.005568814638027049,-0.021479713603818614,0.011137629276054098,0.7592
+Random forest | Price history vs baseline: log-loss improvement,-0.0019809244904581964,-0.0065358962221838185,0.003025817672829525,0.774
+Random forest | Sentiment history vs baseline: accuracy gain,-0.008750994431185362,-0.02545743834526651,0.010342084327764518,0.8016
+Random forest | Sentiment history vs baseline: log-loss improvement,-0.007930022395703775,-0.014654584148524372,-0.00037104504626757145,0.9788
+Random forest | Both vs baseline: accuracy gain,-0.0007955449482895784,-0.012728719172633254,0.011137629276054098,0.5754
+Random forest | Both vs baseline: log-loss improvement,-0.0020518374778923073,-0.006666136455430641,0.0033014856152272106,0.749
+"Logistic regression: Both vs Price history, accuracy gain",-0.003977724741447892,-0.018297533810660304,0.011157517899761047,0.6886
+"Logistic regression: Both vs Price history, log-loss improvement",-0.003567725461551706,-0.007095017779623286,0.0015573949294873013,0.8938
+"Random forest: Both vs Price history, accuracy gain",0.00477326968973747,-0.007955449482895784,0.016706443914081145,0.2682
+"Random forest: Both vs Price history, log-loss improvement",-7.091298743410939e-05,-0.003948013900552863,0.00394279450813368,0.4866

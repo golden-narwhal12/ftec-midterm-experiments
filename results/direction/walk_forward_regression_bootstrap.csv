@@ -1,0 +1,13 @@
+comparison,mean_difference,ci95_low,ci95_high,share_resamples_le_0
+Ordinary linear regression vs training mean: direction accuracy gain,-0.05807478122513922,-0.08989657915672236,-0.022275258552108195,0.9998
+Ordinary linear regression vs no change: squared-error improvement,-0.07219163513285894,-0.16134671571499412,0.06490766911961898,0.855
+Ridge vs training mean: direction accuracy gain,-0.05091487669053302,-0.08353221957040573,-0.016706443914081145,0.9984
+Ridge vs no change: squared-error improvement,-0.07348227564719696,-0.1486496939295878,-0.0003461632668176312,0.9758
+Lasso vs training mean: direction accuracy gain,0.008750994431185362,-0.008750994431185362,0.027048528241845664,0.1828
+Lasso vs no change: squared-error improvement,-0.02824075868748497,-0.07234865674673006,0.01400142354125127,0.9006
+Prophet calendar only vs training mean: direction accuracy gain,-0.050119331742243436,-0.08194112967382657,-0.016686555290374196,0.999
+Prophet calendar only vs no change: squared-error improvement,-0.03945985180143137,-0.0698431353055254,-0.009500525353163173,0.9962
+Prophet + price vs training mean: direction accuracy gain,-0.06205250596658711,-0.10105409705648369,-0.023070803500397773,0.9992
+Prophet + price vs no change: squared-error improvement,-0.16087809231474878,-0.2612169510972124,-0.07141371647977565,0.9996
+Prophet + price + sentiment vs training mean: direction accuracy gain,-0.07478122513922036,-0.11296738265712013,-0.03816626889419281,1.0
+Prophet + price + sentiment vs no change: squared-error improvement,-0.15108210424896193,-0.24442748817152105,-0.05889203983106501,0.999
